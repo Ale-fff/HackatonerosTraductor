@@ -1,0 +1,13 @@
+# Secretos y archivos locales
+.env
+config.json
+
+# Archivos generados por corregir.py
+corregido.txt
+pendientes.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
